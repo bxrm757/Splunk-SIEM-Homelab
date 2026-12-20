@@ -25,27 +25,27 @@ applications in cybersecurity operations.
 [Explain what Splunk is and how organizations
 use it to analyze machine-generated data.]
 
-### 2. Splunk Architecture
+### 2. Using Search
 
 [Explain concepts such as indexes, indexers,
 search heads, and forwarders.]
 
-### 3. Search Processing Language (SPL)
+### 3. Exploring Events
 
 [Document the SPL commands you learned.]
 
-### 4. Dashboards and Reports
+### 4. Using Search Terms
 
 [Explain how Splunk visualizes data and
 supports security monitoring.]
 
-## Hands-On Exercises
+## 5. Commands & Knowledge Objectives
 
 [Describe any exercises you completed.]
 
-## Screenshots
+## 6. Creating Dashboards
 
-[Insert screenshots demonstrating your work.]
+[Pendings] 
 
 ## Cybersecurity Applications
 

@@ -22,17 +22,18 @@ applications in cybersecurity operations.
 
 ### 1. Splunk Overview
 
-[Explain what Splunk is and how organizations
-use it to analyze machine-generated data.]
+- Splunk provides security for organizations by providing data collection, indexing, and alerts to allow organizations to monitor systems, identify problems, and detect security threats. 
 
 ### 2. Using Search
 
-[Explain concepts such as indexes, indexers,
-search heads, and forwarders.]
-
+- Data summaries can be filtered based on host (hostname/IP/FQDM), sources (file path/port), & source types (classification of data)
+- Filtering searches using timeframes are a best practice & allow for more efficient searches
+- Fast, verbose, & smart mode searches allow for various types of searches depending on specific needs of a search
+  
 ### 3. Exploring Events
 
-[Document the SPL commands you learned.]
+- Events can be used to analyze data based on information and further filter searches
+- Events contain various data such as timestamps, dates, IP address, ports, source type, & data information
 
 ### 4. Using Search Terms
 

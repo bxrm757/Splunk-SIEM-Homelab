@@ -53,4 +53,4 @@ applications in cybersecurity operations.
 
 ## Key Takeaways
 
--The intro to Splunk course has provided me with a foundational understanding of Splunk's tools and resources and how they are applicable in cybersecurity. I learned how Splunk organize and processes machine generated data, the importance of log analysis, and how SPL can be used to search and investigate events. This knowledge will serve as a foundation for cultivating practical skills in security monitoring, threat detection, and incident investigation throughout my Splunk SIEM home lab. 
+- The intro to Splunk course has provided me with a foundational understanding of Splunk's tools and resources and how they are applicable in cybersecurity. I learned how Splunk organize and processes machine generated data, the importance of log analysis, and how SPL can be used to search and investigate events. This knowledge will serve as a foundation for cultivating practical skills in security monitoring, threat detection, and incident investigation throughout my Splunk SIEM home lab. 

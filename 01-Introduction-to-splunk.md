@@ -37,28 +37,20 @@ applications in cybersecurity operations.
 
 ### 4. Using Search Terms
 
-[Explain how Splunk visualizes data and
-supports security monitoring.]
+- Wildcard & Boolean operations can be used to further filter searches to optimize efficiency and analysis of searches
 
 ## 5. Commands & Knowledge Objectives
 
-[Describe any exercises you completed.]
+- Commands can be used such as commands, functions, arguments, & clauses to further filter searches for optimization
 
 ## 6. Creating Dashboards
 
-[Pendings] 
+- Dashboards can be utilized to further visualize search queries, dashboard studio can be used to further customized and edit dashboards for presentation and professionalism
 
 ## Cybersecurity Applications
 
-[Explain how the concepts relate to
-SOC analyst responsibilities.]
-
-## Challenges Encountered
-
-[Document any difficulties and how
-you resolved them.]
+- Splunk plays a vital role in cybersecurity by enabling security professionals to collect, monitor, and analyze log data from various sources. SOC analysts can utilize Splunk's in-depth search processing language to investigate suspicious activities and behavior, identify potential security threats, and analyze security events. Splunk's reporting and visualization capabilities help analysts identify unusual patterns and monitor an organization's security environment.  
 
 ## Key Takeaways
 
-[Summarize what you learned and how
-you plan to apply it in your homelab.]
+-The intro to Splunk course has provided me with a foundational understanding of Splunk's tools and resources and how they are applicable in cybersecurity. I learned how Splunk organize and processes machine generated data, the importance of log analysis, and how SPL can be used to search and investigate events. This knowledge will serve as a foundation for cultivating practical skills in security monitoring, threat detection, and incident investigation throughout my Splunk SIEM home lab. 

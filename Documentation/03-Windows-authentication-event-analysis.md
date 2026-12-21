@@ -37,7 +37,7 @@ This lab focuses on analyzing Windows authentication events using Splunk Enterpr
 - Account name ending in $ indicating a Windows computer account
 - Status code 0xC000006D indicates a general authentication failure
 - Was able to search, identify, and evaluate the failed login attempt using various information from the event information
-
+![Failed Login Attempt Investigation](../Screenshots/03-Failed-Login-Investigation.png)
 ### 4. Results & Security Findings
 -Explain
 ## Key Takeaways

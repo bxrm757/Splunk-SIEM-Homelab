@@ -2,9 +2,8 @@
 
 ## Project Overview
 
-This lab focuses on configuring Splunk Enterprise to collect and index Windows Event Logs from a Windows 11 endpoint
-
-The purpose of this exercise is to establish a foundation for security monitoring by collecting operating system, application, and authentication-related events
+This section of the exercise focuses on configuring a Local Event Log with the following channels: Security, System, & Application
+In addition, utilizing a main index for centralization and verifying the log ingestion
 
 ## Learning Objectives
 

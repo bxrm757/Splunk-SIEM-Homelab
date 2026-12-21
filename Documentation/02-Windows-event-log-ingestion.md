@@ -37,6 +37,7 @@ The purpose of this exercise is to establish a foundation for security monitorin
 - After successfully configuring a Local Event Log, used Splunk's Search & Reporting application to verify that Windows Event Logs were succesffully ingested
 - Executed a SPL query to retrieve events from the main index and calculate the number of events associated with each Windows Even Log source type
 
+![Windows Event Log Ingestion Results](../Screenshots/02-ingestion-verification.png)
 ## Key Takeaways
 
 - The intro to Splunk course has provided me with a foundational understanding of Splunk's tools and resources and how they are applicable in cybersecurity. I learned how Splunk organize and processes machine generated data, the importance of log analysis, and how SPL can be used to search and investigate events. This knowledge will serve as a foundation for cultivating practical skills in security monitoring, threat detection, and incident investigation throughout my Splunk SIEM home lab. 

@@ -26,7 +26,7 @@ The purpose of this exercise is to establish a foundation for security monitorin
   - System: Records operating system activity, system errors, and service-related events
   - Application: Records application-generated events, warnings, and errors
 - Collecting these channels specifically provides broader visibility into endpoint activity and supports security monitoring and troubleshooting
-!(../Screenshots/02-event-log-configuration-settings.png)
+![Windows Event Log COnfiguration](../Screenshots/02-event-log-configuration-settings.png)
 ### 3. Configuring the Splunk Index
 
 - Selected the main index to store the collected Windows Event Logs

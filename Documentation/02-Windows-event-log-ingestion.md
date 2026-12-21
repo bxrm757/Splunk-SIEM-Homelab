@@ -36,6 +36,7 @@ The purpose of this exercise is to establish a foundation for security monitorin
 
 - After successfully configuring a Local Event Log, used Splunk's Search & Reporting application to verify that Windows Event Logs were succesffully ingested
 - Executed a SPL query to retrieve events from the main index and calculate the number of events associated with each Windows Even Log source type
+- The search returned 13,958 events, confirming successful ingestion from all three configured channels. Showcasing a successful collection, indexing, and retrieval of Windows Event Logs for analysis
 ![Splunk Index Configuration](../Screenshots/02-event-log-configuration.png)
 ![Windows Event Log Ingestion Results](../Screenshots/02-ingestion-verification.png)
 ## Key Takeaways

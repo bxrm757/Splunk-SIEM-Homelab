@@ -20,14 +20,14 @@ This lab focuses on analyzing Windows authentication events using Splunk Enterpr
 - The search returned 225 successful login events within the selected 24-hour period
 - Examined how Windows records successful authentication activity through Security Event Logs
 - Developed an understanding of how Event ID 4624 can support authentication monitoring and help establish a baseline of normal system activity
-
+![Successful Login Search](../Screenshots/03-Successful-Logins-Search.png)
 ### 2. Failed Logon Analysis (Event ID 4625)
 
-- During Local Event Logs configuration, the following channels were selected to collected different activity
-  - Security: Records authentication attempts, account management activities, and other security related events
-  - System: Records operating system activity, system errors, and service-related events
-  - Application: Records application-generated events, warnings, and errors
-- Collecting these channels specifically provides broader visibility into endpoint activity and supports security monitoring and troubleshooting
+- Performed a controlled authentication test to generate a failed logon event for analysis
+- Executed an additional SPL query targeting Windows Security Event ID 4625 to identify failed authenticaiton attempts
+- This search returned a single Event ID 4625 record
+- Used SPL's table command to organize authentication-related fields, including timestamps, accounts names, logon types, failure reasons, & source addresses
+- Gained experience identify8ing authentication failures and examining the information available for security investigations
   
 ### 3. Authentication Failure Investigation
 - Explain

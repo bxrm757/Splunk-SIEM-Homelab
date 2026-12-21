@@ -30,7 +30,14 @@ This lab focuses on analyzing Windows authentication events using Splunk Enterpr
 - Gained experience identify8ing authentication failures and examining the information available for security investigations
 ![Failed Login Search](../Screenshots/03-Failed-Logins-Search.png)
 ### 3. Authentication Failure Investigation
-- Explain
+
+- Expanded the Event ID 4625 record to examine detailed authentication information
+- Identified Logon Type 2, indicating an interactive authentication attempt
+- Examined the source IP address 127.0.0.1, which represents the local loopback interface
+- Account name ending in $ indicating a Windows computer account
+- Status code 0xC000006D indicates a general authentication failure
+- Was able to search, identify, and evaluate the failed login attempt using various information from the event information
+
 ### 4. Results & Security Findings
 -Explain
 ## Key Takeaways

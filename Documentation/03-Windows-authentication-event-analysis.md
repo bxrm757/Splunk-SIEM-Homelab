@@ -28,7 +28,7 @@ This lab focuses on analyzing Windows authentication events using Splunk Enterpr
 - This search returned a single Event ID 4625 record
 - Used SPL's table command to organize authentication-related fields, including timestamps, accounts names, logon types, failure reasons, & source addresses
 - Gained experience identify8ing authentication failures and examining the information available for security investigations
-  
+![Failed Login Search](../Screenshots/03-Failed-Logins-Search.png)
 ### 3. Authentication Failure Investigation
 - Explain
 ### 4. Results & Security Findings

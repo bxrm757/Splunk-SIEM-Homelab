@@ -39,6 +39,16 @@ This lab focuses on analyzing Windows authentication events using Splunk Enterpr
 - Was able to search, identify, and evaluate the failed login attempt using various information from the event information
 ![Failed Login Attempt Investigation](../Screenshots/03-Failed-Login-Investigation.png)
 ### 4. Results & Security Findings
--Explain
+
+- Successfully identified and analyzed Windows Security Event IDs 4624 & 4625 using Splunk Enterprise
+- Retrieved 225 successful authentication events and subsequently identified one failed authentication event
+- Performed an in-depth investigation of the failed login attempt by expanding the Event ID 4625 record to examine details
+- Recognized that an authentication failure does not automatically indicate malicious activity and requires additional context before drawing conclusions
+  
 ## Key Takeaways
-- Explain
+- Gained hands-on experience analyzing Windows authentication events using Splunk Enterprise and Search Processing Language (SPL)
+- Developed an understanding of Windows Security Event IDs 4624 & 4625and their importance in security monitoring
+- Practiced using SPL queries to search, filter, and organize authentication-related event data
+- Learned how to interpret authentication fields, including logon types, account names, source IP addresses, and failure codes
+- Strengthened investigative skills by examining a failed authentication event and evaluating its potential security implications
+- Recognized the importance of analyzing security events within context rather than assuming that every authentication failure indicates malicious activity

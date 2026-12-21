@@ -30,4 +30,5 @@ The purpose of this exercise is to establish a foundation for security monitorin
 - Explain
 ### 4. Results & Security Findings
 -Explain
-### Key 
+## Key Takeaways
+- Explain

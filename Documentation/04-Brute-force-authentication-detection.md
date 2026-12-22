@@ -35,7 +35,7 @@ Building on previous Windows Event Log ingestion and authentication analysis exe
 - Established a detection threshold of three or more failed authentication events within a five-minute timeframe
 - This detection logic was designed to identify authentication patterns requiring further security investigation
 ![Brute force detection SQL query events](../Screenshots/04-Brute-force-detection-query.png)
-![Brute force detection SQL query statistics](Screenshots/04-Brute-force-detection-statistics.png)
+![Brute force detection SQL query statistics](../Screenshots/04-Brute-force-detection-statistics.png)
 ### 4. Detection Results & Analysis
 
 - Identified three failed authentication events occurring within approximately six seconds

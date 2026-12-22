@@ -29,8 +29,27 @@ Building on previous Windows Event Log ingestion and authentication analysis exe
   
 ### 3. Developing the SPL Brute Force Detection Query
 
+- Developed a threshold-based SPL query to identify repeated failed authentication attempts
+- Used the bin command to organize authentication events into five-minute intervals
+- Applied the stats count command to calculate the number of failed authentication events associated with each account
+- Established a detection threshold of three or more failed authentication events within a five-minute timeframe
+- This detection logic was designed to identify authentication patterns requiring further security investigation
+  
 ### 4. Detection Results & Analysis
 
+- Identified three failed authentication events occurring within approximately six seconds
+- The events shared the same computer account, Logon Type 2, and source address
+- The observed event patter met the defined detection criteria of three failures within a five-minute interval
+- The repeated authentication failures warranted additional investigation to determine their cause and security significance
+  
 ### 5. Authentication Event Correlation
 
+- Executed an SPL query targeting Windows Security Event IDs 4624 & 4625 to compare successful and failed authentication activity
+- Organized authentication events chronologically to examine their sequnece
+- Identified three failed interactive logons occurring within approximately six seconds
+- Observed successful cached interactive and workstation unlock events approximately three seconds after the final failed authentication
+- Compared authentication timestamps, account identifiers, logon types, and source addresses
+- Determined that the available evidence was insufficient to establish a direct relationship that confirmed malicious activity
+  
 ## Key Takeaways
+

@@ -25,7 +25,7 @@ Technologies will be documented as the lab progresses.
 
 ## Project Progress
 
-Status: In Progress
+Status: Completed
 
 ## Documentation
 

@@ -53,3 +53,9 @@ Building on previous Windows Event Log ingestion and authentication analysis exe
   
 ## Key Takeaways
 
+- Gained hands-on experience developing a threshold-based authentication detection using Splunk SPL
+- Strengthened my understanding of Windows authentication events and their relevance to security monitoring
+- Practiced using time-based aggregation to identify repeated authentication failures
+- Developed experience correlating successful and failed authentication events to provide additional investigative context
+- Learned the importance of examining security events critically rather than assuming that repeated failures automatically indicates malicious activity
+- Established foundational detection engineering and SOC investigation skills that can be utilized in future exercises

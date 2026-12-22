@@ -26,7 +26,7 @@ Building on previous Windows Event Log ingestion and authentication analysis exe
 - Executed an SPL query targeting Windows Security Event ID 4625
 - Identified four failed authentication events occurring within approximately six seconds
 - Examined the timestamps, account identifiers, logon types, and source addresses associated with the events
-  
+![Failed Login Attempt](../Screenshots/04-Verify-failed-authentication-events.png)
 ### 3. Developing the SPL Brute Force Detection Query
 
 - Developed a threshold-based SPL query to identify repeated failed authentication attempts
@@ -34,14 +34,15 @@ Building on previous Windows Event Log ingestion and authentication analysis exe
 - Applied the stats count command to calculate the number of failed authentication events associated with each account
 - Established a detection threshold of three or more failed authentication events within a five-minute timeframe
 - This detection logic was designed to identify authentication patterns requiring further security investigation
-  
+![Brute force detection SQL query events](../Screenshots/04-Brute-force-detection-query.png)
+![Brute force detection SQL query statistics](Screenshots/04-Brute-force-detection-statistics.png)
 ### 4. Detection Results & Analysis
 
 - Identified three failed authentication events occurring within approximately six seconds
 - The events shared the same computer account, Logon Type 2, and source address
 - The observed event patter met the defined detection criteria of three failures within a five-minute interval
 - The repeated authentication failures warranted additional investigation to determine their cause and security significance
-  
+![Successful Logins After Failure](../Screenshots/04-Investigate-successful-logons-after-failures.png)
 ### 5. Authentication Event Correlation
 
 - Executed an SPL query targeting Windows Security Event IDs 4624 & 4625 to compare successful and failed authentication activity
@@ -50,7 +51,8 @@ Building on previous Windows Event Log ingestion and authentication analysis exe
 - Observed successful cached interactive and workstation unlock events approximately three seconds after the final failed authentication
 - Compared authentication timestamps, account identifiers, logon types, and source addresses
 - Determined that the available evidence was insufficient to establish a direct relationship that confirmed malicious activity
-  
+- Saved the findings as a report for future accessibility and proper documentation 
+![Report](../Screenshots/04-Brute-force-detection-report.png)
 ## Key Takeaways
 
 - Gained hands-on experience developing a threshold-based authentication detection using Splunk SPL

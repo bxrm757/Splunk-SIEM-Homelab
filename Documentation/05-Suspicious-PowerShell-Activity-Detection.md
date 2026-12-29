@@ -233,10 +233,6 @@ The result demonstrated that Splunk could identify encoded execution indicators 
 
 The detected activity originated from the controlled simulation and was not evidence of an actual compromise.
 
-**Screenshot: Encoded PowerShell Detection**
-
-*Insert screenshot showing the successful detection and matching event.*
-
 ### Detection 3: Suspicious PowerShell Keywords
 
 **Objective:** Search for PowerShell execution patterns that may warrant further investigation.

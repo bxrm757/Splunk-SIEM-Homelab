@@ -130,12 +130,7 @@ An additional command was executed using the `-NoProfile` and `-NonInteractive` 
 These parameters are commonly used in legitimate automation but may also appear in suspicious execution activity.
 
 The test completed successfully and returned the expected output.
-
-**Screenshot: PowerShell Activity Simulation**
-
-*Insert screenshot showing the simulated execution commands and their results.*
-
----
+![PowerShell Activity Simulation](../Screenshots/05-Screenshots/05-PowerShell-Activity-Simulation.png)
 
 ## 5. Windows Event Log Collection
 

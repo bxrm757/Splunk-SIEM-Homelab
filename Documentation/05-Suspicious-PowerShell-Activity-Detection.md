@@ -179,7 +179,7 @@ Windows PowerShell was used to extract Event IDs 4103 and 4104 from the PowerShe
 The collected events were exported into:
 
 **PowerShell_Events.csv**
-
+![PowerShell Log Export](../Screenshots/05-Screenshots/05-PowerShell-Event-Export.png)
 The CSV contained the following fields:
 
 | Field | Description |

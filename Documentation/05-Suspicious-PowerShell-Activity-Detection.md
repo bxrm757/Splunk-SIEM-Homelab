@@ -164,7 +164,6 @@ PowerShell Script Block Logging provides security analysts with visibility into 
 
 This telemetry can assist investigations involving suspicious scripts, encoded commands, and potentially unauthorized PowerShell activity.
 ![Event ID 4104 Verification](../Screenshots/05-Screenshots/05-Event-ID-4104.png)
----
 
 ## 6. Splunk Log Ingestion
 
@@ -214,11 +213,7 @@ This demonstrated that the Splunk CLI could successfully ingest Windows event da
 Events were grouped by Windows Event ID using SPL.
 
 This analysis was designed to distinguish between module activity and script block execution.
-
-**Screenshot: PowerShell Event Distribution**
-
-*Insert event distribution screenshot.*
-
+![PowerShell Event Distribution](../Screenshots/05-Screenshots/05-PowerShell-Event-Distribution.png)
 ### Detection 2: Encoded PowerShell Execution
 
 **Objective:** Identify PowerShell script blocks containing encoded execution indicators.

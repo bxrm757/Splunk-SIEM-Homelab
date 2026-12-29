@@ -283,13 +283,7 @@ Because this count differed from the earlier ingestion verification, the results
 The command frequency analysis also revealed lengthy PowerShell script blocks associated with Windows configuration activity.
 
 These events demonstrate why security analysts must distinguish routine operating system activity from genuinely suspicious execution.
-
-**Screenshot: PowerShell Command Frequency Analysis**
-
-*Insert screenshot showing grouped script block activity.*
-
----
-
+![PowerShell Command Frequency](../Screenshots/05-Screenshots/05-PowerShell-Command-Frequency.png)
 ## 8. MITRE ATT&CK Mapping
 
 The simulated encoded PowerShell execution was mapped to the MITRE ATT&CK framework.

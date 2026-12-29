@@ -45,7 +45,7 @@ The investigation focused on identifying encoded PowerShell execution, analyzing
 | 4104 | PowerShell Script Block Logging |
 
 These events provide visibility into PowerShell execution and support investigations involving potentially suspicious scripting activity.
-![PowerShell Logging Configuration](../Screenshots/05-Screenshots/05-PowerShell-Logging-Configuration.png)
+
 ### Objective
 
 Configure Windows PowerShell logging to capture script execution details for subsequent security analysis.
@@ -89,11 +89,7 @@ The resulting values confirmed:
 - Script Block Logging: Enabled
 - Module Logging: Enabled
 
-**Screenshot: PowerShell Logging Configuration**
-
-*Insert screenshot showing the registry configuration and verification results.*
-
----
+![PowerShell Logging Configuration](../Screenshots/05-Screenshots/05-PowerShell-Logging-Configuration.png)
 
 ## 4. PowerShell Activity Simulation
 

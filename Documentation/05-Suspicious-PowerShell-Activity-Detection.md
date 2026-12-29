@@ -163,11 +163,7 @@ This confirmed that the configured logging policies were functioning and recordi
 PowerShell Script Block Logging provides security analysts with visibility into executed script content.
 
 This telemetry can assist investigations involving suspicious scripts, encoded commands, and potentially unauthorized PowerShell activity.
-
-**Screenshot: Event ID 4104 Verification**
-
-*Insert Event Viewer screenshot showing the recorded PowerShell script block.*
-
+![Event ID 4104 Verification](../Screenshots/05-Screenshots/05-Event-ID-4104.png)
 ---
 
 ## 6. Splunk Log Ingestion

@@ -204,13 +204,7 @@ A broader search was subsequently performed to identify the indexed data.
 The investigation confirmed that **94 PowerShell events** were indexed and searchable at the initial verification checkpoint.
 
 This demonstrated that the Splunk CLI could successfully ingest Windows event data without relying on the graphical Add Data interface.
-
-**Screenshot: Splunk Log Ingestion Verification**
-
-*Insert screenshot showing the CSV source and indexed event count.*
-
----
-
+![Log Ingestion Verification](../Screenshots/05-Screenshots/05-Splunk-Log-Ingestion-Verficiation.png)
 ## 7. PowerShell Detection and Analysis
 
 ### Detection 1: PowerShell Event Distribution

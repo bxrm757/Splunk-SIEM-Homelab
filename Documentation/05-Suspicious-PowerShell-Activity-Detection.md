@@ -269,11 +269,7 @@ A five-minute time interval was used to analyze the distribution of recorded exe
 This approach can help identify unusual concentrations of PowerShell execution.
 
 **Investigation status:** Timeline interpretation pending final review.
-
-**Screenshot: PowerShell Activity Timeline**
-
-*Insert Splunk timeline visualization.*
-
+![Activity Timeline](../Screenshots/05-Screenshots/05-PowerShell-Activity-Timeline.png)
 ### Detection 5: PowerShell Command Frequency
 
 **Objective:** Identify recurring PowerShell script blocks and examine execution frequency.

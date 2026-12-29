@@ -247,10 +247,6 @@ These indicators may appear in legitimate scripts or potentially malicious activ
 
 **Investigation status:** Final matching-event count not yet documented.
 
-**Screenshot: Suspicious PowerShell Keyword Analysis**
-
-*Insert screenshot showing the search results.*
-
 ### Detection 4: PowerShell Activity Timeline
 
 **Objective:** Examine the frequency of PowerShell script block events over time.
